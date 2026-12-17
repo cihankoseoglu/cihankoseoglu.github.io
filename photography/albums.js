@@ -710,13 +710,13 @@ window.ALBUMS = [
    },
    {
     "src": "/photography/photos/london-02/86.jpg",
-    "w": 1601,
-    "h": 2400
+    "w": 2400,
+    "h": 1601
    },
    {
     "src": "/photography/photos/london-02/87.jpg",
-    "w": 1601,
-    "h": 2400
+    "w": 2400,
+    "h": 1601
    },
    {
     "src": "/photography/photos/london-02/88.jpg",
@@ -725,8 +725,8 @@ window.ALBUMS = [
    },
    {
     "src": "/photography/photos/london-02/89.jpg",
-    "w": 1601,
-    "h": 2400
+    "w": 2400,
+    "h": 1601
    },
    {
     "src": "/photography/photos/london-02/90.jpg",
@@ -785,13 +785,13 @@ window.ALBUMS = [
    },
    {
     "src": "/photography/photos/london-02/101.jpg",
-    "w": 2400,
-    "h": 1601
+    "w": 1601,
+    "h": 2400
    },
    {
     "src": "/photography/photos/london-02/102.jpg",
-    "w": 2400,
-    "h": 1601
+    "w": 1601,
+    "h": 2400
    },
    {
     "src": "/photography/photos/london-02/103.jpg",
@@ -800,31 +800,6 @@ window.ALBUMS = [
    },
    {
     "src": "/photography/photos/london-02/104.jpg",
-    "w": 2400,
-    "h": 1601
-   },
-   {
-    "src": "/photography/photos/london-02/105.jpg",
-    "w": 2400,
-    "h": 1601
-   },
-   {
-    "src": "/photography/photos/london-02/106.jpg",
-    "w": 1601,
-    "h": 2400
-   },
-   {
-    "src": "/photography/photos/london-02/107.jpg",
-    "w": 1601,
-    "h": 2400
-   },
-   {
-    "src": "/photography/photos/london-02/108.jpg",
-    "w": 2400,
-    "h": 1601
-   },
-   {
-    "src": "/photography/photos/london-02/109.jpg",
     "w": 1601,
     "h": 2400
    }
