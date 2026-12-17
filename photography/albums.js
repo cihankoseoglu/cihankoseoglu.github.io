@@ -1,6 +1,1067 @@
 // Albums for /photography, newest first. Managed by _build/album.py; titles and alt texts can be edited by hand.
 window.ALBUMS = [
  {
+  "slug": "london-01",
+  "title": "london // 01",
+  "year": 2026,
+  "date": "2026-12",
+  "photos": [
+   {
+    "src": "/photography/photos/london-01/01.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/london-01/02.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/03.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/04.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/05.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/06.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/07.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/08.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/09.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/10.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/11.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/12.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/13.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/14.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/15.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/16.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/17.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/london-01/18.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/19.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/20.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/21.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/22.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/23.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/24.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/25.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/26.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/27.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/28.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/29.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/30.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/31.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/32.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/33.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/34.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/35.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/36.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/37.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/38.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/39.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/40.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/41.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/london-01/42.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/london-01/43.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/44.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/london-01/45.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/london-01/46.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/47.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/48.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/49.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/50.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/51.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/52.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-01/53.jpg",
+    "w": 2400,
+    "h": 1601
+   }
+  ],
+  "cover": "/photography/photos/london-01/cover.jpg",
+  "thumb": "/photography/photos/london-01/cover-400.jpg",
+  "row": "/photography/photos/london-01/cover-132.jpg",
+  "share": "/photography/photos/london-01/share.jpg"
+ },
+ {
+  "slug": "london-02",
+  "title": "london // 02",
+  "year": 2026,
+  "date": "2026-12",
+  "photos": [
+   {
+    "src": "/photography/photos/london-02/01.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/02.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/03.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/04.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/05.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/06.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/07.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/08.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/09.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/10.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/11.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/12.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/london-02/13.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/14.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/15.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/16.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/17.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/18.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/19.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/20.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/21.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/22.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/london-02/23.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/24.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/25.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/26.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/27.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/28.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/29.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/30.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/31.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/32.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/33.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/london-02/34.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/35.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/36.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/37.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/38.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/39.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/40.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/41.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/london-02/42.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/london-02/43.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/44.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/45.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/46.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/47.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/48.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/london-02/49.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/50.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/51.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/52.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/53.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/54.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/55.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/london-02/56.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/57.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/58.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/59.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/60.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/61.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/62.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/63.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/64.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/65.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/london-02/66.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/67.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/68.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/69.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/london-02/70.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/71.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/london-02/72.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/73.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/london-02/74.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/london-02/75.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/76.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/london-02/77.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/78.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/london-02/79.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/london-02/80.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/london-02/81.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/london-02/82.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/83.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/84.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/london-02/85.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/86.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/87.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/london-02/88.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/london-02/89.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/90.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/london-02/91.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/92.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/93.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/94.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/95.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/96.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/97.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/98.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/99.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/100.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/101.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/102.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/103.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/104.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/105.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/106.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/107.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/london-02/108.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/london-02/109.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/london-02/110.jpg",
+    "w": 1601,
+    "h": 2400
+   }
+  ],
+  "cover": "/photography/photos/london-02/cover.jpg",
+  "thumb": "/photography/photos/london-02/cover-400.jpg",
+  "row": "/photography/photos/london-02/cover-132.jpg",
+  "share": "/photography/photos/london-02/share.jpg"
+ },
+ {
+  "slug": "dublin-01",
+  "title": "dublin // 01",
+  "year": 2026,
+  "date": "2026-12",
+  "photos": [
+   {
+    "src": "/photography/photos/dublin-01/01.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/dublin-01/02.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/dublin-01/03.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/dublin-01/04.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/dublin-01/05.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/dublin-01/06.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/dublin-01/07.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/dublin-01/08.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/dublin-01/09.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/dublin-01/10.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/dublin-01/11.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/dublin-01/12.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/dublin-01/13.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/dublin-01/14.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/dublin-01/15.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/dublin-01/16.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/dublin-01/17.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/dublin-01/18.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/dublin-01/19.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/dublin-01/20.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/dublin-01/21.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/dublin-01/22.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/dublin-01/23.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/dublin-01/24.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/dublin-01/25.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/dublin-01/26.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/dublin-01/27.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/dublin-01/28.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/dublin-01/29.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/dublin-01/30.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/dublin-01/31.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/dublin-01/32.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/dublin-01/33.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/dublin-01/34.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/dublin-01/35.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/dublin-01/36.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/dublin-01/37.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/dublin-01/38.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/dublin-01/39.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/dublin-01/40.jpg",
+    "w": 2400,
+    "h": 1601
+   },
+   {
+    "src": "/photography/photos/dublin-01/41.jpg",
+    "w": 1601,
+    "h": 2400
+   },
+   {
+    "src": "/photography/photos/dublin-01/42.jpg",
+    "w": 2400,
+    "h": 1601
+   }
+  ],
+  "cover": "/photography/photos/dublin-01/cover.jpg",
+  "thumb": "/photography/photos/dublin-01/cover-400.jpg",
+  "row": "/photography/photos/dublin-01/cover-132.jpg",
+  "share": "/photography/photos/dublin-01/share.jpg"
+ },
+ {
   "slug": "sariyer",
   "title": "Sariyer",
   "year": 2026,
